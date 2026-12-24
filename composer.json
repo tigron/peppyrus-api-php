@@ -16,7 +16,7 @@
   ],
   "require": {
     "php": ">=7.4",
-    "guzzlehttp/guzzle": "^7.6",    
+    "guzzlehttp/guzzle": "^7.6 || ^8.0",    
     "ext-curl": "*",
     "ext-json": "*",
     "ext-openssl": "*",
